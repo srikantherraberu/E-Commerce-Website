@@ -156,7 +156,7 @@ const products = [
     {
         id: 18,
         name: "BackPack",
-        description: "stdylish and durable laptop backpack",
+        description: "stylish and durable laptop backpack",
         price: 1244,
         image: "images/backpack.jpg",
         category: "Accessories",
